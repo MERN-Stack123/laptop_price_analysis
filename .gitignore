@@ -1,0 +1,7 @@
+# ignore virtual environment folders
+venv/
+env/
+# ignore data files
+data/
+*.csv
+*.json
